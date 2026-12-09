@@ -1,4 +1,4 @@
-<h1 align="center">Bonjour, je suis Ramy Bezriche 👋</h1>
+<h1 align="center">Bonjour, je suis Ramy Bezriche</h1>
 
 <p align="center">
   <strong>Élève ingénieur en informatique (cybersécurité) à l'USTHB · Développeur web full stack</strong>
@@ -16,11 +16,11 @@
 
 ## À propos
 
-- 🎓 Cinquième année d'ingénieur d'État en informatique à l'USTHB (Alger), spécialité cybersécurité, diplôme prévu en 2027
-- 💻 Développeur web full stack en freelance pour des clients en France depuis septembre 2025
-- 🏢 Stages au département IT de Shams Djazair (2026) et chez Djezzy, Technology & Innovation (2024)
-- 🌍 Basé à Alger · français B2, anglais C1
-- 🎯 Objectif : un master de génie logiciel en France, puis devenir architecte logiciel
+- Cinquième année d'ingénieur d'État en informatique à l'USTHB (Alger), spécialité cybersécurité, diplôme prévu en 2027
+- Développeur web full stack en freelance pour des clients en France depuis septembre 2025
+- Stages au département IT de Shams Djazair (2026) et chez Djezzy, Technology & Innovation (2024)
+- Basé à Alger · français B2, anglais C1
+- Objectif : un master de génie logiciel en France, puis devenir architecte logiciel
 
 ## Projets professionnels
 
