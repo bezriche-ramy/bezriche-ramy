@@ -1,72 +1,61 @@
-<h1 align="center">Hey, I'm Ramy Bezriche 👋</h1>
+<h1 align="center">Bonjour, je suis Ramy Bezriche 👋</h1>
 
 <p align="center">
-  <strong>Computer Science student at USTHB · Full-stack developer · Security enthusiast</strong>
+  <strong>Élève ingénieur en informatique (cybersécurité) à l'USTHB · Développeur web full stack</strong>
 </p>
 
 <p align="center">
-  I build dependable web products, backend systems, and automation tools—with a focus on clean interfaces, practical architecture, and secure data flows.
+  Je crée des applications web utiles, de l'idée jusqu'à la mise en ligne, avec une attention particulière à l'architecture et à la sécurité.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ramy-bezriche"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ramybezriche@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Ramy" /></a>
-  <a href="https://github.com/bezriche-ramy?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://linkedin.com/in/ramy-bezriche"><img src="https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ramybezriche@gmail.com"><img src="https://img.shields.io/badge/E--mail-M'%C3%A9crire-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Écrire à Ramy" /></a>
+  <a href="https://github.com/bezriche-ramy?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Mes%20d%C3%A9p%C3%B4ts-181717?style=flat-square&logo=github&logoColor=white" alt="Dépôts GitHub" /></a>
 </p>
 
-## About me
+## À propos
 
-- 🎓 Studying Computer Science at the University of Science and Technology Houari Boumediene (USTHB)
-- 🛠️ Building full-stack products with JavaScript, TypeScript, React, Node.js, and Python
-- 🔐 Interested in application security, OCR pipelines, APIs, and observable backend systems
-- 🌍 Based in Algiers, Algeria
-- 🤝 Open to internships, collaborations, and interesting product ideas
+- 🎓 Cinquième année d'ingénieur d'État en informatique à l'USTHB (Alger), spécialité cybersécurité, diplôme prévu en 2027
+- 💻 Développeur web full stack en freelance pour des clients en France depuis septembre 2025
+- 🏢 Stages au département IT de Shams Djazair (2026) et chez Djezzy, Technology & Innovation (2024)
+- 🌍 Basé à Alger · français B2, anglais C1
+- 🎯 Objectif : un master de génie logiciel en France, puis devenir architecte logiciel
 
-## Selected work
+## Projets professionnels
 
-| Project | Highlights | Built with |
+| Projet | Description | Technologies |
 | :--- | :--- | :--- |
-| **[EcoWeb DZ](https://github.com/bezriche-ramy/ecowebdz)** · [Live demo](https://ecowebdz.vercel.app) | Multilingual storefront with seller tooling, public checkout, and isolated user data. | Astro, Express, Supabase |
-| **[Shams Task](https://github.com/bezriche-ramy/shams_task)** · [Live demo](https://shams-task.vercel.app) | Role-based task management dashboard backed by Google Sheets. | React, TypeScript, Express |
-| **FlashOCR** | Extracts and classifies text from images, PDFs, and video through a FastAPI pipeline. | Python, FastAPI, OCR |
-| **[Djezzy Smart KPI](https://github.com/bezriche-ramy/djezzy-web-site)** | Authenticated telecom monitoring dashboard with anomaly detection and TWAMP health APIs. | Express, Chart.js, JWT |
-| **[Algeria National Team](https://github.com/bezriche-ramy/algeria_nationel_team)** | Interactive football experience featuring team history, players, and 3D trophies. | React, Three.js, Vite |
-| **[Crypto Client–Server](https://github.com/bezriche-ramy/crypto-project-python-version)** | Secure-messaging lab exploring multiple encryption algorithms and real-time communication. | Python, Cryptography |
+| **WeLink** · dépôt privé<br><sub>Stage chez Shams Djazair, 2026</sub> | Plateforme interne de gestion de projets, où les équipes suivent leurs projets, leurs tâches, leurs réunions et leurs fichiers. Files d'attente pour les traitements asynchrones, messagerie en temps réel et microservices orientés événements pour les e-mails et les invitations de calendrier. Déployée sur un VPS avec intégration et déploiement continus. | React, Vite, NestJS, PostgreSQL, MinIO, BullMQ, Centrifugo, Docker Compose |
+| **ELEV8** · [myelev8.app](https://myelev8.app) · dépôt privé<br><sub>Freelance, client en France</sub> | Plateforme web de coaching sportif en trois langues, avec un espace coach, un espace athlète et un espace administrateur. Paiements Stripe et Stripe Connect, contrats versionnés en PDF, messagerie et séances en direct. Plus de 650 tests unitaires et de bout en bout. J'ai développé la plateforme web uniquement. | Next.js, TypeScript, Stripe, Centrifugo, Vitest, Playwright, Docker |
+| **UMEL Couture** · [umelcouture.com](https://umelcouture.com)<br><sub>Freelance, client en France</sub> | Prise de rendez-vous en ligne pour une boutique de robes de mariée, avec empreinte bancaire Stripe. Logiciel d'atelier sur tablette qui remplace les classeurs papier : dossier client, devis, contrats et factures signés, stock des robes de location. | Next.js, React, TypeScript, Prisma, PostgreSQL, Stripe, Nginx |
 
-## Tech I work with
+## Autres projets
+
+| Projet | Description | Technologies |
+| :--- | :--- | :--- |
+| **VAMOS** | Application web pour agences de voyage : gestion et réservation de forfaits, suivi d'itinéraires et cartes interactives. | Full stack |
+| **[KPI Analyzer](https://github.com/bezriche-ramy/djezzy-web-site)** | Outil d'analyse des indicateurs télécom, avec alertes, détection d'anomalies et visualisation des données. | Express, Chart.js, JWT |
+| **[CryptDecrypt](https://github.com/bezriche-ramy/crypto-project-python-version)** | Application de démonstration de plusieurs algorithmes de chiffrement. | Java, Python |
+| **Cloud Security Lab** | Environnement virtualisé de test d'intrusion, avec renforcement de la sécurité (hardening). | Virtualisation |
+| **[Compiler](https://github.com/bezriche-ramy/Projet-Compilation-MINI-COMPILATEUR)** | Analyse lexicale et syntaxique, avec gestion des rapports d'erreurs. | C, Flex, Bison |
+
+## Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,nodejs,express,python,fastapi,flask,supabase,tailwind,threejs,git&perline=14" alt="JavaScript, TypeScript, React, Next.js, Astro, Node.js, Express, Python, FastAPI, Flask, Supabase, Tailwind CSS, Three.js, and Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,nodejs,nestjs,prisma,postgres,mongodb,mysql,docker,linux,git,python,java,c,cpp,tailwind,vitest&perline=10" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, NestJS, Prisma, PostgreSQL, MongoDB, MySQL, Docker, Linux, Git, Python, Java, C, C++, Tailwind CSS et Vitest" />
 </p>
 
-## Beyond the code
-
-I enjoy turning rough ideas into usable demos, especially when a project combines a polished interface with interesting backend logic. Recent themes in my work include e-commerce, operational dashboards, document processing, real-time communication, and security.
-
-<details>
-<summary><strong>More projects</strong></summary>
-
-<br />
-
-- [VetCare Clinic](https://github.com/bezriche-ramy/medhi_doctor) — bilingual veterinary clinic and booking experience
-- [New Port](https://github.com/bezriche-ramy/new-port) — motion-led personal portfolio built with React and GSAP
-- [Calling Interview Platform](https://github.com/bezriche-ramy/Calling-Interview-Platform) — remote interview workflow for recruiters and candidates
-- [Simple Chat App](https://github.com/bezriche-ramy/simple-chat-app) — real-time rooms, presence, and typing indicators with Flask-SocketIO
-- [Metric Calculator](https://github.com/bezriche-ramy/metric-java-project) — Java CLI for AST-based source-code metrics
-- [Mini Compilateur](https://github.com/bezriche-ramy/Projet-Compilation-MINI-COMPILATEUR) — academic compiler project written in C
-
-</details>
-
-## Contribution graph
+## Activité sur GitHub
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bezriche-ramy/bezriche-ramy/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bezriche-ramy/bezriche-ramy/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/bezriche-ramy/bezriche-ramy/output/github-snake.svg" alt="Animation of Ramy's GitHub contribution graph" />
+    <img src="https://raw.githubusercontent.com/bezriche-ramy/bezriche-ramy/output/github-snake.svg" alt="Animation du graphique de contributions de Ramy" />
   </picture>
 </p>
 
 <p align="center">
-  <em>Have a project in mind? <a href="mailto:ramybezriche@gmail.com">Let's talk.</a></em>
+  <em>Un projet en tête ? <a href="mailto:ramybezriche@gmail.com">Écrivez-moi.</a></em>
 </p>
